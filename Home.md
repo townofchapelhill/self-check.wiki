@@ -4,9 +4,9 @@
 ### XML
 #### Daily
 The result set accessed is:
-`obj.Report.Tablix1.EventDateTimePaging_Collection.EventDateTimePaging.EventDateTime_Collection.EventDateTime`
+```obj.Report.Tablix1.EventDateTimePaging_Collection.EventDateTimePaging.EventDateTime_Collection.EventDateTime```
 which has a row for each day of the month.
-`
+```
 {
   "Report": {
     "Tablix1": {
@@ -54,4 +54,4 @@ which has a row for each day of the month.
                 "_TotalTransactions": "2104"
               },
               ...
-`
+```
